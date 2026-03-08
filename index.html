@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+
+<div class="calculator-container"> 
+    <h1 class="title">Grade Calculator</h1>
+    
+    <div class="input-group">
+        <label for="seatworks-score">Seatworks Score</label>
+        <input type="number" id="seatwork-score"  min="0" step="any">
+    </div>
+
+    <div class="input-group">
+        <label for="seatwork-total">Seatwork Total:</label>
+        <input type="number" id="seatwork-total"  min="1" step="any">
+    </div>
+
+    <div class="input-group">
+        <label for="exam-score">Exam Score</label>
+        <input type="number" id="exam-score"  min="0" step="any">
+    </div>
+
+    <div class="input-group">
+        <label for="exam-total">Exam Total:</label>
+        <input type="number" id="exam-total"  min="1" step="any">
+    </div>
+
+    <div class="button-group">
+        <button id="calculate-button">Calculate</button>
+    </div>
+    <h3 id="result-label" class="result-label">Result: </h3>
+</div>
+
+<script src="calculation.js"></script>
+</body>
+</html>
